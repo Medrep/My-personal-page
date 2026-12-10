@@ -1,32 +1,36 @@
-
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#FBF7F0" />
 
   <title>Alex Kucheruk | IT Outsourcing & Software Delivery</title>
+
   <meta name="description"
-    content="Practical conversations about hiring developers, working with outsourcing partners, managing remote teams, and solving software delivery challenges." />
+        content="Practical conversations about hiring developers, working with outsourcing partners, managing remote teams, and solving software delivery challenges." />
 
   <link rel="canonical" href="https://alexkucheruk.me/" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://alexkucheruk.me/" />
+  <meta property="og:url"
+        content="https://alexkucheruk.me/" />
   <meta property="og:title"
-    content="Alex Kucheruk | IT Outsourcing & Software Delivery" />
+        content="Alex Kucheruk | IT Outsourcing & Software Delivery" />
   <meta property="og:description"
-    content="Practical conversations about hiring developers, working with outsourcing partners, managing remote teams, and solving software delivery challenges." />
+        content="Practical conversations about hiring developers, outsourcing, remote teams, and software delivery." />
   <meta property="og:image"
-    content="https://alexkucheruk.me/image02.jpeg" />
+        content="https://alexkucheruk.me/image02.jpeg" />
 
-  <!-- Existing Google Analytics integration -->
-  <!-- TODO: Review analytics consent and privacy requirements. -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RBR7PZBNB3"></script>
+  <!-- Existing Google Analytics -->
+  <!-- Privacy and consent handling needs separate review. -->
+  <script async
+    src="https://www.googletagmanager.com/gtag/js?id=G-RBR7PZBNB3">
+  </script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+    function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
     gtag('config', 'G-RBR7PZBNB3');
   </script>
@@ -35,21 +39,28 @@
 
   <style>
     .lift {
-      transition: transform .18s ease, box-shadow .18s ease;
+      transition:
+        transform .18s ease,
+        box-shadow .18s ease;
     }
+
     .lift:hover {
       transform: translateY(-2px);
     }
+
     .press {
       transition: transform .12s ease;
     }
+
     .press:active {
       transform: translateY(1px);
     }
+
     @media (prefers-reduced-motion: reduce) {
       .lift, .press {
         transition: none !important;
       }
+
       .lift:hover, .press:active {
         transform: none !important;
       }
@@ -59,73 +70,88 @@
 
 <body class="bg-[#FBF7F0] text-slate-900 antialiased">
 
-  <main class="mx-auto max-w-2xl px-5 py-7 sm:py-14">
-
-    <!-- Preserve desktop top spacing -->
-    <div class="hidden h-6 sm:block" aria-hidden="true"></div>
+  <main
+    class="mx-auto max-w-[1024px] px-4 pb-10 pt-7 sm:px-6 sm:pt-14 lg:px-8 lg:pt-16"
+  >
 
     <!-- HERO -->
     <section
-      class="rounded-2xl bg-slate-900 px-6 py-7 text-white sm:mt-4 sm:px-7 sm:py-9"
+      class="rounded-[26px] bg-slate-900 px-6 py-7 text-white sm:px-8 sm:py-9 lg:px-12 lg:py-12"
       aria-labelledby="hero-heading"
     >
-      <div class="flex flex-col gap-5 sm:flex-row sm:items-start sm:gap-7">
+      <div
+        class="grid grid-cols-1 gap-6 md:grid-cols-[200px_minmax(0,1fr)] md:items-start md:gap-10 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-12"
+      >
 
-        <!-- Portrait and name -->
-        <div class="mx-auto shrink-0 sm:mx-0">
+        <!-- Portrait -->
+        <div class="flex flex-col items-center">
+
           <img
             src="./image02.jpeg"
             alt="Portrait of Alex Kucheruk"
-            class="mx-auto h-28 w-28 rounded-2xl object-cover ring-1 ring-white/10 sm:h-44 sm:w-44"
+            class="h-28 w-28 rounded-2xl object-cover ring-1 ring-white/10 md:h-44 md:w-44 lg:h-48 lg:w-48"
             loading="eager"
             decoding="async"
           />
 
-          <h1 class="mt-3 text-center text-base font-semibold text-white sm:text-lg">
+          <h1
+            class="mt-3 text-center text-base font-semibold tracking-tight text-white md:mt-4 md:text-xl"
+          >
             Alex Kucheruk
           </h1>
+
         </div>
 
-        <!-- Intro -->
+        <!-- Introduction -->
         <div class="flex min-w-0 flex-col">
 
-          <p class="text-xs font-medium leading-relaxed tracking-wide text-white/65">
+          <p
+            class="text-xs font-medium leading-relaxed tracking-wide text-slate-300 lg:text-[13px]"
+          >
             IT Outsourcing · Software Delivery · Remote Teams
           </p>
 
           <h2
             id="hero-heading"
-            class="mt-3 text-[26px] font-semibold leading-tight tracking-tight sm:text-3xl"
+            class="mt-3 text-[26px] font-semibold leading-[1.17] tracking-tight sm:text-[30px] lg:mt-4 lg:text-[36px]"
           >
-            Hiring developers, working with an external team, or trying to get a project back on track?
+            Hiring developers, working with an external team,
+            or trying to get a project back on track?
           </h2>
 
-          <p class="mt-4 text-sm leading-relaxed text-white/75 sm:text-[15px]">
-            I've spent years managing software delivery and operations.
-            If you're weighing your options or dealing with a challenge,
-            I'm happy to share my experience and help you think it through.
+          <p
+            class="mt-4 text-sm leading-[1.75] text-slate-300 sm:text-[15px] lg:mt-5 lg:text-base"
+          >
+            I've spent years managing software delivery and
+            operations. If you're weighing your options or dealing
+            with a challenge, I'm happy to share my experience
+            and help you think it through.
           </p>
 
-          <div class="mt-6">
+          <!-- Hero actions -->
+          <div
+            class="mt-6 flex flex-col items-center gap-4 md:mt-8 md:flex-row md:flex-wrap md:justify-start md:gap-6"
+          >
+
             <a
               href="https://cal.com/alexkucheruk/30min"
               target="_blank"
               rel="noopener noreferrer"
-              class="press inline-flex w-full items-center justify-center rounded-lg bg-white px-4 py-3 text-center text-sm font-semibold text-slate-900 hover:bg-white/90 focus:outline-none focus:ring-2 focus:ring-white/40"
+              class="press inline-flex min-h-12 w-full items-center justify-center rounded-lg bg-white px-6 py-3 text-center text-sm font-semibold text-slate-900 hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white md:w-auto"
             >
               Book a free 30-minute conversation
             </a>
+
+            <a
+              href="https://pl.linkedin.com/in/alexkucheruk"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-sm text-slate-300 underline decoration-slate-500 underline-offset-4 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+            >
+              Connect on LinkedIn
+            </a>
+
           </div>
-
-          <a
-            href="https://pl.linkedin.com/in/alexkucheruk"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="mt-3 self-center text-sm text-white/70 underline decoration-white/30 underline-offset-4 hover:text-white focus:outline-none focus:ring-2 focus:ring-white/40"
-          >
-            Connect on LinkedIn
-          </a>
-
         </div>
       </div>
     </section>
@@ -133,153 +159,220 @@
     <!-- ABOUT -->
     <section
       id="about"
-      class="lift mt-8 rounded-2xl border border-slate-200 bg-white px-6 py-7"
+      class="lift mt-6 rounded-[24px] border border-slate-200 bg-white px-6 py-7 sm:mt-8 sm:px-8 sm:py-9 lg:px-10 lg:py-10"
       aria-labelledby="about-heading"
     >
-      <h2 id="about-heading" class="text-xl font-semibold tracking-tight">
-        About me
-      </h2>
 
-      <div class="mt-3 space-y-3 text-sm leading-relaxed text-slate-700 sm:text-[15px]">
-        <p>
-          I'm Alex Kucheruk, a software delivery and operations leader
-          based in Poland.
-        </p>
+      <div
+        class="grid grid-cols-1 gap-4 md:grid-cols-[210px_minmax(0,1fr)] md:gap-10"
+      >
 
-        <p>
-          I've served as COO and Head of Delivery, working across
-          engineering, hiring, client relationships, and business operations.
-        </p>
+        <div>
+          <h2
+            id="about-heading"
+            class="text-xl font-semibold tracking-tight lg:text-2xl"
+          >
+            About me
+          </h2>
+        </div>
 
-        <p>
-          My experience covers both the business and delivery sides of
-          IT outsourcing — from finding the right people and building
-          distributed teams to managing client expectations and helping
-          struggling projects recover.
-        </p>
+        <div
+          class="space-y-4 text-sm leading-[1.75] text-slate-700 sm:text-[15px] lg:text-base"
+        >
 
-        <p>
-          One thing I've learned: delivery problems aren't always technical.
-          Unclear expectations, missing ownership, and poor communication
-          can cause just as much trouble as the code itself.
-        </p>
+          <p>
+            I'm Alex Kucheruk, a software delivery and operations
+            leader based in Poland.
+          </p>
+
+          <p>
+            I've served as COO and Head of Delivery, working
+            across engineering, hiring, client relationships,
+            and business operations.
+          </p>
+
+          <p>
+            My experience covers both the business and delivery
+            sides of IT outsourcing: finding the right people,
+            building distributed teams, managing client
+            expectations, and helping struggling projects recover.
+          </p>
+
+          <p>
+            One thing I've learned: delivery problems aren't always
+            technical. Unclear expectations, missing ownership,
+            and poor communication can cause just as much trouble
+            as the code itself.
+          </p>
+
+        </div>
       </div>
     </section>
 
     <!-- TOPICS -->
     <section
       id="topics"
-      class="lift mt-8 rounded-2xl border border-slate-200 bg-white px-6 py-7"
+      class="lift mt-6 rounded-[24px] border border-slate-200 bg-white px-6 py-7 sm:mt-8 sm:px-8 sm:py-9 lg:px-10 lg:py-10"
       aria-labelledby="topics-heading"
     >
-      <h2 id="topics-heading" class="text-xl font-semibold tracking-tight">
-        What can we talk about?
-      </h2>
 
-      <div class="mt-5 space-y-5 text-sm leading-relaxed text-slate-700 sm:text-[15px]">
-
-        <div>
-          <h3 class="font-semibold text-slate-900">
-            Hiring developers or expanding your team
-          </h3>
-          <p class="mt-1">
-            Should you hire in-house, work with contractors, or bring in
-            an external development team? Let's look at the options
-            and trade-offs.
-          </p>
-        </div>
+      <div
+        class="grid grid-cols-1 gap-5 md:grid-cols-[210px_minmax(0,1fr)] md:gap-10"
+      >
 
         <div>
-          <h3 class="font-semibold text-slate-900">
-            Choosing and working with outsourcing partners
-          </h3>
-          <p class="mt-1">
-            What should you look for beyond presentations and hourly rates?
-            What matters when choosing a partner and keeping the
-            relationship working?
-          </p>
+          <h2
+            id="topics-heading"
+            class="text-xl font-semibold tracking-tight lg:text-2xl"
+          >
+            What can we talk about?
+          </h2>
         </div>
 
-        <div>
-          <h3 class="font-semibold text-slate-900">
-            Managing remote engineering teams
-          </h3>
-          <p class="mt-1">
-            Communication, accountability, expectations, and delivery
-            processes. How do you keep distributed teams working effectively?
-          </p>
-        </div>
+        <div class="divide-y divide-slate-100">
 
-        <div>
-          <h3 class="font-semibold text-slate-900">
-            When things aren't going as planned
-          </h3>
-          <p class="mt-1">
-            Missed deadlines, underperforming teams, or difficult vendor
-            relationships. Let's look at what might be going wrong and
-            what you could try next.
-          </p>
-        </div>
+          <article class="pb-5">
+            <h3
+              class="text-sm font-semibold text-slate-900 sm:text-[15px] lg:text-base"
+            >
+              Hiring developers or expanding your team
+            </h3>
+            <p
+              class="mt-2 text-sm leading-[1.75] text-slate-700 sm:text-[15px]"
+            >
+              Should you hire in-house, work with contractors,
+              or bring in an external development team?
+              Let's look at the options and trade-offs.
+            </p>
+          </article>
 
+          <article class="py-5">
+            <h3
+              class="text-sm font-semibold text-slate-900 sm:text-[15px] lg:text-base"
+            >
+              Choosing and working with outsourcing partners
+            </h3>
+            <p
+              class="mt-2 text-sm leading-[1.75] text-slate-700 sm:text-[15px]"
+            >
+              What should you look for beyond presentations
+              and hourly rates? What matters when choosing
+              a partner and building a relationship that works?
+            </p>
+          </article>
+
+          <article class="py-5">
+            <h3
+              class="text-sm font-semibold text-slate-900 sm:text-[15px] lg:text-base"
+            >
+              Managing remote engineering teams
+            </h3>
+            <p
+              class="mt-2 text-sm leading-[1.75] text-slate-700 sm:text-[15px]"
+            >
+              Communication, accountability, expectations,
+              and delivery processes. How do you keep
+              distributed teams working effectively?
+            </p>
+          </article>
+
+          <article class="pt-5">
+            <h3
+              class="text-sm font-semibold text-slate-900 sm:text-[15px] lg:text-base"
+            >
+              When things aren't going as planned
+            </h3>
+            <p
+              class="mt-2 text-sm leading-[1.75] text-slate-700 sm:text-[15px]"
+            >
+              Missed deadlines, underperforming teams,
+              or difficult vendor relationships. Let's look at
+              what might be going wrong and what you could try next.
+            </p>
+          </article>
+
+        </div>
       </div>
     </section>
 
-    <!-- CONTACT / BOOKING -->
+    <!-- CONTACT -->
     <section
       id="book"
-      class="mt-8 rounded-2xl border border-slate-200 bg-white px-6 py-7"
+      class="mt-6 rounded-[24px] border border-slate-200 bg-white px-6 py-7 sm:mt-8 sm:px-8 sm:py-9 lg:px-10 lg:py-10"
       aria-labelledby="book-heading"
     >
-      <h2 id="book-heading" class="text-xl font-semibold tracking-tight">
-        Let's talk
-      </h2>
 
-      <div class="mt-3 space-y-3 text-sm leading-relaxed text-slate-700 sm:text-[15px]">
-        <p>
-          Have a question, a plan, or a challenge you'd like to discuss?
-        </p>
+      <div
+        class="grid grid-cols-1 gap-4 md:grid-cols-[210px_minmax(0,1fr)] md:gap-10"
+      >
 
-        <p>
-          I enjoy meeting people in the industry, comparing notes,
-          and hearing what they're working on.
-        </p>
+        <div>
+          <h2
+            id="book-heading"
+            class="text-xl font-semibold tracking-tight lg:text-2xl"
+          >
+            Let's talk
+          </h2>
+        </div>
 
-        <p>
-          No obligation — just a practical conversation.
-        </p>
+        <div>
+          <div
+            class="space-y-3 text-sm leading-[1.75] text-slate-700 sm:text-[15px] lg:text-base"
+          >
+
+            <p>
+              Have a question, a plan, or a challenge you'd
+              like to discuss?
+            </p>
+
+            <p>
+              I enjoy meeting people in the industry,
+              comparing notes, and hearing what they're working on.
+            </p>
+
+            <p>
+              No obligation. Just a practical conversation.
+            </p>
+
+          </div>
+
+          <div class="mt-6">
+            <a
+              href="https://cal.com/alexkucheruk/30min"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="press inline-flex min-h-12 w-full items-center justify-center rounded-lg bg-slate-900 px-6 py-3 text-center text-sm font-semibold text-white hover:bg-slate-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-slate-900 sm:w-auto"
+            >
+              Book a free 30-minute conversation
+            </a>
+          </div>
+
+          <p class="mt-4 text-sm text-slate-600">
+            Prefer to connect first?
+            <a
+              href="https://pl.linkedin.com/in/alexkucheruk"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-medium text-slate-900 underline underline-offset-4 hover:text-slate-600"
+            >
+              Find me on LinkedIn
+            </a>.
+          </p>
+
+          <!-- Add personal email when confirmed. -->
+        </div>
       </div>
-
-      <div class="mt-5">
-        <a
-          href="https://cal.com/alexkucheruk/30min"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="press inline-flex w-full items-center justify-center rounded-lg bg-slate-900 px-4 py-3 text-center text-sm font-semibold text-white hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-slate-400/40"
-        >
-          Book a free 30-minute conversation
-        </a>
-      </div>
-
-      <p class="mt-4 text-center text-sm text-slate-600">
-        Prefer to connect first?
-        <a
-          href="https://pl.linkedin.com/in/alexkucheruk"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="font-medium text-slate-900 underline underline-offset-4 hover:text-slate-600"
-        >
-          Find me on LinkedIn
-        </a>.
-      </p>
-
-      <!-- TODO: Add a verified personal email address here. -->
     </section>
 
     <!-- FOOTER -->
-    <footer class="mt-8 border-t border-slate-200 pt-6 text-sm text-slate-500">
-      © <span id="year">2026</span> Alex Kucheruk
+    <footer
+      class="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 pt-6 text-sm text-slate-500"
+    >
+      <span>
+        © <span id="year">2026</span> Alex Kucheruk
+      </span>
 
-      <!-- TODO: Add a Privacy Notice link after publishing it. -->
+      <!-- Add verified Privacy Notice link here. -->
     </footer>
 
   </main>
